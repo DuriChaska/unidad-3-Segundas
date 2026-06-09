@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MiApp</string>
+    <string name="nombre_alumno">Kim Du Ri Carrillo Chavez (23150326)</string>
+
+    <!-- Botones en español -->
+    <string name="btn_navegador">Abrir Navegador</string>
+    <string name="btn_maps">Abrir Mapas</string>
+    <string name="btn_whatsapp">Abrir WhatsApp</string>
+    <string name="btn_segunda">Ir a Segunda Pantalla</string>
+    <string name="btn_tercera">Enviar Saludo</string>
+</resources>

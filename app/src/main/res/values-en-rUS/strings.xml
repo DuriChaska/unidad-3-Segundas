@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_navegador">Open Browser</string>
+    <string name="btn_maps">Open Maps</string>
+    <string name="btn_whatsapp">Open WhatsApp</string>
+    <string name="btn_segunda">Go to Second Screen</string>
+    <string name="btn_tercera">Send Greeting</string>
+</resources>
